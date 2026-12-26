@@ -1,0 +1,6 @@
+{
+  "name": "VELOCITY X",
+  "description": "Flagship luxury hyper-superbike digital showcase featuring scroll-controlled cinematic video, interactive telemetry specifications, engineering deep-dives, and private allocation reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
